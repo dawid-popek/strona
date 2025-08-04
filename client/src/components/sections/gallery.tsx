@@ -117,15 +117,7 @@ export default function Gallery() {
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
           transition={{ duration: 0.8, delay: 0.6 }}
         >
-          <p className="text-charcoal/70 mb-6">Chcesz zobaczyć więcej naszych prac?</p>
-            <Button
-              onClick={handleBookingClick}
-              variant="outline"
-              className="bg-white text-soft-gold border-soft-gold hover:shadow-lg btn-primary-enhanced transition-all duration-300 px-6 py-3 rounded-full"
-            >
-              <Images className="mr-2 h-4 w-4" />
-              Sprawdź nasz profil
-            </Button>
+          <p className="text-charcoal/70">Każda metamorfoza to nasza pasja i dumny efekt wspólnej pracy</p>
           </motion.div>
         </div>
       </section>

@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 export default function Hero() {
   return (
-    <section id="hero" className="relative min-h-screen flex items-center justify-center">
+    <section id="hero" className="relative min-h-screen flex items-center justify-center pt-16 sm:pt-20">
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{

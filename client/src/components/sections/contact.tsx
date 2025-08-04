@@ -90,14 +90,7 @@ export default function Contact() {
                     <div>
                       <h4 className="font-semibold text-charcoal mb-1">Rezerwacje</h4>
                       <p className="text-charcoal/70 mb-3">Umów wizytę online przez Booksy</p>
-                      <Button
-                        onClick={handleBookingClick}
-                        className="soft-gold hover:bg-[hsl(40,35%,65%)] text-white text-sm font-bold rounded-full btn-primary-enhanced shadow-lg transition-all duration-300"
-                        size="sm"
-                      >
-                        <ExternalLink className="mr-2 h-4 w-4" />
-                        Booksy Profile
-                      </Button>
+                      <p className="text-sm text-charcoal/60">Dostępne online przez Booksy</p>
                     </div>
                   </div>
                 </div>

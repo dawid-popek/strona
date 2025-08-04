@@ -36,16 +36,7 @@ export default function About() {
                 Nasze wnętrze zostało zaprojektowane z myślą o komforcie i spokoju - jasne kolory, naturalne materiały i dbałość o każdy detal tworzą przestrzeń, w której możesz się zrelaksować i cieszyć profesjonalną opieką.
               </p>
             </div>
-            <div className="mt-8">
-              <Button
-                onClick={handleBookingClick}
-                variant="outline"
-                className="bg-white text-soft-gold border-soft-gold hover:shadow-lg btn-primary-enhanced transition-all duration-300 px-6 py-3 rounded-full"
-              >
-                <UserCheck className="mr-2 h-4 w-4" />
-                Poznaj mnie bliżej
-              </Button>
-            </div>
+
           </motion.div>
           
           <motion.div
