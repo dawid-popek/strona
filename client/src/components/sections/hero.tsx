@@ -1,12 +1,7 @@
-import { Button } from "@/components/ui/button";
-import { Calendar } from "lucide-react";
+import BooksyButton from "@/components/booksy-button";
 import { motion } from "framer-motion";
 
 export default function Hero() {
-  const handleBookingClick = () => {
-    window.open("https://booksy.com", "_blank", "noopener,noreferrer");
-  };
-
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center">
       <div 
@@ -18,7 +13,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-white/40"></div>
       </div>
       
-      <div className="relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+      <div className="relative z-10 text-center px-6 sm:px-8 lg:px-12 max-w-5xl mx-auto">
         <motion.h1 
           className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-charcoal mb-6"
           style={{ fontFamily: 'Lora, serif' }}
@@ -31,7 +26,7 @@ export default function Hero() {
         </motion.h1>
         
         <motion.p 
-          className="text-xl sm:text-2xl text-charcoal mb-8 font-light"
+          className="text-xl sm:text-2xl text-charcoal mb-8 font-light hero-subtitle"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
@@ -40,7 +35,7 @@ export default function Hero() {
         </motion.p>
         
         <motion.p 
-          className="text-lg text-charcoal/80 mb-10 max-w-2xl mx-auto"
+          className="text-base sm:text-lg text-charcoal/80 mb-10 max-w-3xl mx-auto leading-relaxed"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
@@ -53,13 +48,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
         >
-          <Button
-            onClick={handleBookingClick}
-            className="soft-gold hover:bg-[hsl(40,35%,65%)] text-white font-semibold px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 text-lg"
-          >
-            <Calendar className="mr-3 h-5 w-5" />
-            Umów wizytę przez Booksy
-          </Button>
+          <BooksyButton size="lg" />
         </motion.div>
       </div>
     </section>

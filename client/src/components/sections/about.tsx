@@ -13,7 +13,7 @@ export default function About() {
   };
 
   return (
-    <section id="about" className="py-20 warm-beige">
+    <section id="about" className="py-12 sm:py-20 warm-beige section-padding">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 items-center" ref={ref}>
           <motion.div
@@ -40,7 +40,7 @@ export default function About() {
               <Button
                 onClick={handleBookingClick}
                 variant="outline"
-                className="bg-white text-soft-gold border-soft-gold hover:shadow-lg transition-all duration-300 px-6 py-3 rounded-full"
+                className="bg-white text-soft-gold border-soft-gold hover:shadow-lg btn-primary-enhanced transition-all duration-300 px-6 py-3 rounded-full"
               >
                 <UserCheck className="mr-2 h-4 w-4" />
                 Poznaj mnie bliżej

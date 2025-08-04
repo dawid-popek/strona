@@ -59,7 +59,7 @@ export default function Services() {
   ];
 
   return (
-    <section id="services" className="py-20 bg-white">
+    <section id="services" className="py-12 sm:py-20 bg-white section-padding">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-16 animate-on-scroll"
@@ -85,7 +85,7 @@ export default function Services() {
               transition={{ duration: 0.8, delay: index * 0.1 }}
               className="animate-on-scroll"
             >
-              <Card className={`h-full text-center hover:shadow-lg transition-all duration-300 ${
+              <Card className={`h-full text-center service-card ${
                 service.featured ? 'soft-gold/10 border-2 border-soft-gold/20' : 'light-gray'
               }`}>
                 <CardContent className="p-8">
@@ -119,7 +119,7 @@ export default function Services() {
         >
           <Button
             onClick={handleBookingClick}
-            className="soft-gold hover:bg-[hsl(40,35%,65%)] text-white font-semibold px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-300"
+            className="soft-gold hover:bg-[hsl(40,35%,65%)] text-white font-bold px-8 py-4 rounded-full shadow-xl hover:shadow-2xl btn-primary-enhanced transition-all duration-300"
           >
             <Calendar className="mr-3 h-5 w-5" />
             Zarezerwuj termin

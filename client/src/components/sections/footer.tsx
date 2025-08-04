@@ -65,7 +65,7 @@ export default function Footer() {
             <p className="text-gray-300 mb-4">Skorzystaj z naszego systemu rezerwacji online</p>
             <Button
               onClick={handleBookingClick}
-              className="soft-gold hover:bg-[hsl(40,35%,65%)] text-white font-semibold rounded-full transition-all duration-300"
+              className="soft-gold hover:bg-[hsl(40,35%,65%)] text-white font-bold rounded-full btn-primary-enhanced shadow-lg transition-all duration-300"
             >
               <Calendar className="mr-2 h-4 w-4" />
               Booksy

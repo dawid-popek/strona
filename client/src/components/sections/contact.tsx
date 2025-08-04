@@ -18,7 +18,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-20 bg-white">
+    <section id="contact" className="py-12 sm:py-20 bg-white section-padding">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-16 animate-on-scroll"
@@ -92,7 +92,7 @@ export default function Contact() {
                       <p className="text-charcoal/70 mb-3">Umów wizytę online przez Booksy</p>
                       <Button
                         onClick={handleBookingClick}
-                        className="soft-gold hover:bg-[hsl(40,35%,65%)] text-white text-sm font-semibold rounded-full transition-all duration-300"
+                        className="soft-gold hover:bg-[hsl(40,35%,65%)] text-white text-sm font-bold rounded-full btn-primary-enhanced shadow-lg transition-all duration-300"
                         size="sm"
                       >
                         <ExternalLink className="mr-2 h-4 w-4" />
@@ -127,7 +127,7 @@ export default function Contact() {
                   <Button
                     onClick={handleDirectionsClick}
                     variant="outline"
-                    className="bg-white text-soft-gold border-soft-gold hover:shadow-lg transition-all duration-300 px-6 py-3 rounded-full"
+                    className="bg-white text-soft-gold border-soft-gold hover:shadow-lg btn-primary-enhanced transition-all duration-300 px-6 py-3 rounded-full"
                   >
                     <Navigation className="mr-2 h-4 w-4" />
                     Pokaż drogę
