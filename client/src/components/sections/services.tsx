@@ -85,16 +85,10 @@ export default function Services() {
               transition={{ duration: 0.8, delay: index * 0.1 }}
               className="animate-on-scroll"
             >
-              <Card className={`h-full text-center service-card ${
-                service.featured ? 'bg-gradient-to-br from-amber-50 to-yellow-50 border-2 border-amber-200 shadow-lg' : 'light-gray'
-              }`}>
+              <Card className="h-full text-center service-card light-gray">
                 <CardContent className="p-8">
-                  <div className={`w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 ${
-                    service.featured ? 'bg-gradient-to-br from-amber-400 to-yellow-500 shadow-md' : 'bg-[hsl(40,30%,70%)]/20'
-                  }`}>
-                    <service.icon className={`h-8 w-8 ${
-                      service.featured ? 'text-white' : 'text-soft-gold'
-                    }`} />
+                  <div className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 bg-[hsl(40,30%,70%)]/20">
+                    <service.icon className="h-8 w-8 text-soft-gold" />
                   </div>
                   <h3 className="font-serif text-xl font-semibold text-charcoal mb-4" style={{ fontFamily: 'Lora, serif' }}>
                     {service.title}
