@@ -79,3 +79,31 @@ Preferred communication style: Simple, everyday language.
 - **Session Management**: connect-pg-simple for PostgreSQL session storage
 - **Date Handling**: date-fns for date manipulation and formatting
 - **Build Optimization**: Separate client/server builds with appropriate bundling
+- **Security**: Production headers, request limits, and error handling
+- **Monitoring**: Health check endpoints and application logging
+- **Deployment**: Multi-platform support (Render, Railway, Heroku, Vercel)
+
+# Deployment Architecture
+## Build Process
+1. **Frontend Build**: Vite optimizes React app → `dist/public/`
+2. **Backend Build**: esbuild bundles Express server → `dist/index.js`
+3. **Static Serving**: Express serves built frontend in production
+4. **Health Monitoring**: `/api/health` and `/api/status` endpoints
+
+## Hosting Platform Configurations
+- **Render**: `render.yaml` with auto-deploy from Git
+- **Railway**: `railway.json` with Nixpacks builder
+- **Heroku**: `Procfile` with slug optimization
+- **Vercel**: `vercel.json` with serverless functions
+- **Docker**: Multi-stage build with Alpine Linux
+
+## Environment Variables
+- `NODE_ENV`: production/development mode switching
+- `PORT`: Server port (default: 5000)
+- `DATABASE_URL`: PostgreSQL connection string (if using DB)
+
+## Security Features
+- Content Security Policy headers
+- Request size limits (10MB)
+- XSS and clickjacking protection
+- Non-root Docker user
